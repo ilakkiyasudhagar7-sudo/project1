@@ -1,0 +1,14 @@
+# Never upload secrets or virtual environments
+.env
+.venv/
+__pycache__/
+*.pyc
+*.pyo
+*.pyd
+
+# IDE/editor files
+.vscode/
+.idea/
+
+# Misc
+.DS_Store
